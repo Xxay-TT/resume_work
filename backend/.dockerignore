@@ -1,0 +1,7 @@
+.env
+.idea
+tmp
+storage
+*.exe
+*.test
+coverage.out

@@ -1,0 +1,40 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Runtime output
+tmp/
+storage/
+*.log
+
+# Personal documents and generated reports
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# Go artifacts
+*.exe
+*.test
+coverage.out
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
